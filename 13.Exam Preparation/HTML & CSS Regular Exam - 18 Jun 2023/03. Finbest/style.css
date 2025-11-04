@@ -1,0 +1,356 @@
+*,
+*::before,
+*::after {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+ul,
+ol {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+}
+
+:root {
+    --max-width: 1920px;
+    --green: #ade2df;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f3f5fa;
+}
+
+.green {
+    background-color: var(--green);
+}
+.header{
+    background-color: #fff;
+}
+
+.navigation {
+    display: flex;
+    align-items: center;
+    margin: 0 auto;
+    justify-content: space-between;
+    max-width: var(--max-width);
+    width: 100%;
+    padding: 0 15rem;
+}
+
+.navigation .list {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 4rem;
+
+}
+
+.navigation .item a {
+    color: #000;
+    font-size: 1.25rem;
+
+}
+
+.navigation .auth {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+}
+
+.navigation .auth .item.green {
+    padding: 20px 30px;
+    margin: 40px 0;
+    border-radius: 10px;
+}
+
+.section {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.section.first {
+    flex-direction: column;
+    gap: 3rem;
+    padding: 7.5rem 0;
+}
+
+.section .title {
+    font-size: 80px;
+    font-weight: 600;
+}
+
+.section .text {
+    font-size: 22px;
+}
+
+.section .btn-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.section .btn {
+    background-color: #000;
+    color: #fff;
+    font-size: 1.25rem;
+    padding: 1.75rem 3.5rem;
+    border-radius: 10px;
+    border: none;
+}
+
+.section.second {
+    flex-direction: row;
+    padding: 100px 0;
+    gap: 0;
+
+}
+
+.section.second .container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 2rem;
+    max-width: 486px;
+    width: 100%;
+    padding: 1rem 2rem 7rem 2rem;
+    border-left: 1px solid #e7e7e7;
+    border-right: 1px solid #e7e7e7;
+}
+
+.section.second .container .title {
+    font-size: 3rem;
+}
+.section.second .container .text{
+    text-align: center;
+}
+
+.section.third {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7.25rem;
+}
+
+.section.third .img-container {
+    max-width: 495px;
+    width: 100%;
+    border: 2px dashed #95b3b1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.section.third .content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 4rem;
+}
+
+.bold {
+    font-weight: bold;
+    margin-bottom: 1rem;
+}
+
+.section.third .content .title {
+    font-size: 3rem;
+    max-width: 20ch;
+}
+
+.section.third .content .text {
+    max-width: 52ch;
+}
+
+.section.third .content .text:nth-child(2) {
+    padding-bottom: 2.5rem;
+}
+
+.section.third .content a {
+
+    font-size: 1.25rem;
+    color: #000;
+    border-bottom: 1px solid black;
+}
+
+.section.fourth {
+    padding: 4rem 0 6rem 0;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+    background-color: #f3f5fa;
+}
+
+.section.fourth .title {
+    font-size: 3rem;
+}
+
+.section.fourth>a {
+    font-size: 1.25rem;
+    color: #000;
+    padding: 0.5rem 1rem;
+    border-radius: 0.5rem;
+}
+
+.section.fifth{
+    max-width: var(--max-width);
+    margin: 0 auto;
+    border-radius: 1.25rem;
+    overflow: hidden;
+    border: 2px solid #f3f5fa;
+    align-items: stretch;
+    padding-top: 2rem;
+    margin-bottom:4.5rem ;
+}
+.section.fifth .container {
+    background-color: white;
+    
+    border-top-left-radius: 1.25rem;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+
+
+}
+
+.section.fifth .card {
+    display: flex;
+    background-color: #ffffff;
+    flex-direction: column;
+    padding: 0 2rem;
+    border-right: 2px solid #f0f0f0;
+    align-items: center;
+    align-items: center;
+
+}
+
+.section.fifth .container:last-child {
+    border-right: none;
+}
+
+.section.fifth .card .title {
+    font-size: 1.75rem;
+    margin-bottom: 1rem;
+
+}
+
+.section.fifth .card .text {
+    font-size: 1.25rem;
+    max-width: 26ch;
+    margin-bottom: 1rem;
+}
+
+.section.fifth .card .price {
+  
+    display: block;
+    margin-bottom: 2rem;
+    padding-bottom: 2rem;
+    border-bottom: 2px solid #f0f0f0;
+
+}
+.section.fifth .card .price span{
+      font-size: 3rem;
+    font-weight: 700;
+}
+
+
+.section.fifth .card a {
+    width: 100%;
+    text-align: center;
+    font-size: 1.25rem;
+    color: #000;
+    margin-top: 2rem;
+    padding: 1.75rem 1rem;
+    flex-grow: 1;
+    border-radius: 0.5rem;
+    
+}
+.second-container{
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    align-items: stretch;
+    justify-content: space-between;
+    border-top-right-radius: 1.25rem;
+    padding: 2rem;
+    /* margin-top: -2rem; */
+}
+.second-container .label{
+    
+    width: 100%;
+    padding-bottom: 0.5rem;
+    font-size: 1.25rem;
+    font-weight: 700;
+    text-align: center;
+}
+
+.second-container .text.bold{
+    max-width: 38ch;
+    font-size: 1.75rem;
+   font-weight: 500;
+   padding-bottom: 2rem;
+} 
+.second-container .text{
+    font-size: 1.25rem;
+    padding-bottom: 1rem;
+}
+.second-container>a {
+padding: 1.75rem 0;
+background-color: #000;
+width: 100%;
+color: #fff;
+text-align: center;
+border-radius: 0.5rem;
+}
+.section.six{
+    flex-direction: column;
+    gap: 0.5rem;
+}
+.section.six .title{
+    max-width: 17ch;
+    text-align: center;
+}
+.section.six .text{
+    font-size: 1.5rem;
+    max-width: 50ch;
+    padding-bottom: 3.5rem;
+}
+.section.six .btn-container{
+    padding-bottom: 6.5rem;
+}
+.footer .container {
+    display: flex;
+    max-width: var(--max-width);
+    margin: 0 auto;
+    align-items: center;
+    justify-content: space-between;
+    padding:1rem 5.25rem 1rem 4rem ;
+}
+.footer .container .icon-container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+}
+.footer .container .icon {
+    font-size: 1.25rem;
+    color: #000;
+}
+.footer .container .right{
+    font-size: 1.25rem;
+    padding: 1.5rem 0;
+}

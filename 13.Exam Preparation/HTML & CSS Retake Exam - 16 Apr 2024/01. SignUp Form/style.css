@@ -1,0 +1,111 @@
+*,
+*::after,
+*::before {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Kode Mono', sans-serif;
+    background-color: var(--bg);
+}
+
+:root {
+    --bg: #c1bdba;
+    --form-clr: #24333c;
+    --green-btn: #1ab188;
+    --gray-btn: #435359;
+    --gray-clr: #a0b3b0;
+}
+
+a {
+    text-decoration: none;
+}
+
+.form {
+    max-width: 755px;
+    width: 100%;
+    margin: 2rem auto;
+    background-color: var(--form-clr);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+    padding: 2rem;
+}
+
+.row {
+    width: 100%;
+    display: flex;
+    position: relative;
+
+}
+.row .input{
+    position: relative;
+    display: inline-block;
+}
+.form .row input {
+    flex-grow: 1;
+    font-family: 'Kode Mono', sans-serif;
+    font-size: 1.5rem;
+    background-color:#24333c ;
+    border: 1px solid var(--gray-clr);
+    padding: 0.5rem 0 0.25rem 0.75rem
+}
+.form .title{
+    color: #fff;
+    font-size: 2.75rem;
+    font-weight: 400;
+}
+
+.form .names {
+    display: flex;
+    gap: 1rem;
+    background-color: #24333c;
+}
+
+.form .row a {
+    flex-grow: 1;
+    font-size: 1.5rem;
+    text-align: center;
+}
+
+.form .btn {
+    background-color: var(--gray-btn);
+    padding: 1rem;
+    color: var(--gray-clr);
+    transition: background-color 600ms ease-in-out, color 600ms ease-in-out;
+}
+
+.form .btn.primary {
+    background-color: var(--green-btn);
+    color: #fff;
+    
+}
+
+.form .btn.primary:last-child {
+    width: 100%;
+    flex-grow: 1;
+    font-size: 2rem;
+    font-weight: bold;
+    font-family: 'Kode Mono', sans-serif;
+    padding: 1rem;
+    border: none;
+}
+.form .row .input .placeholder{
+    position: absolute;
+    color: var(--gray-clr);
+    top: 25%;
+    left: 5%;
+    font-size: 1.5rem;
+    
+}
+.form .row .input .placeholder .asterix{
+    color: var(--green-btn);
+}
+.form .btn-container .secondary:hover{
+background-color:#179a77;
+color: #fff;
+}

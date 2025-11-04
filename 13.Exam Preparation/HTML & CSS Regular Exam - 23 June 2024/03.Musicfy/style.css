@@ -1,0 +1,245 @@
+*,
+*::before,
+*::after {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+ul {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+}
+
+body {
+    font-family: 'Lato', sans-serif;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: 'Montserat', sans-serif;
+}
+
+.header {
+    padding: 5px 30px;
+    background-color: black;
+    color: white;
+}
+
+.header .container {
+    max-width: 1900px;
+    display: flex;
+    width: 100%;
+    margin: 0 auto;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header .logo {
+    width: 100px;
+    height: auto;
+
+}
+
+.header .list {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 3.25rem;
+}
+
+.header .list .item a {
+    color: #fff;
+    font-weight: bold;
+    font-size: 1.25rem;
+}
+
+.green-container {
+    position: relative;
+    height: 375px;
+    background-color: #1db954;
+}
+
+.green-container .wrapper {
+    position: relative;
+    max-width:1900px;
+    width: 100%;
+    display: flex;
+    padding-top: 3rem;
+    margin: 0 auto;
+    align-items: center;
+    justify-content: center;
+}
+
+.green-container .wrapper h2 {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #fff;
+
+}
+
+.green-container .wrapper img {
+    position: absolute;
+    left: -1%;
+    bottom: -750%;
+    width: 880px;
+}
+
+.card-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 222px;
+    position: absolute;
+    z-index: 2;
+    bottom: 0%;
+    left: 50%;
+    transform: translate(-50%,50%);
+   
+}
+
+.card {
+    width: 520px;
+    height: 500px;
+    border-radius: 0.75rem;
+    box-shadow: 0 0 3px 3px rgb(0, 0, 0, 0.3);
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 1rem;
+    background-color: #fff;
+    overflow: hidden;
+}
+.card h2{
+    margin: 1rem auto;
+    color: #54546d;
+}
+.card .list{
+    margin: 0 4rem;
+    display: flex;
+    flex-direction: column;
+    list-style: circle;
+    font-size: 1.25rem;
+    gap: 1rem;
+}
+.card .list .item{
+    color: #54546d;
+}
+.card  .btn{
+    margin: 0 auto;
+    padding: 1rem 3rem;
+    border-radius: 3rem;
+    font-size: 1.25rem;
+    color: #fff;
+    font-weight: 700;
+    background-color: #1db954 ;
+}
+.card .divider{
+    border: 1px solid white;
+    height: 50px;
+}
+.card .month{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem 0;
+    gap: 1rem;
+    background-color: #191414;
+    width: 100%;
+    color: #fff;
+    font-size: 1.75rem;
+}
+.second-container{
+    color: #191414;
+    max-width: 1800px;
+    width: 100%;
+    margin: 24rem auto;
+    display: flex;
+    
+    align-items: center;
+    justify-content: space-around;
+}
+.second-container img{
+   width: 500px; 
+}
+.second-container .content{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 1rem;
+    font-weight: 600;
+    max-width: 1200px;
+}
+.second-container .content .title{
+    font-size: 1.75rem;
+}
+.second-container .content .text {
+    font-size: 1.25rem;
+    padding-right: 12rem;
+    font-weight: 500;
+}
+.xp {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+    color: #191414;
+    padding-bottom: 6rem;
+}
+.xp  .title{
+ font-size:4rem;   
+}
+.xp>.text{
+font-size: 1.5rem;
+}
+.xp .table{
+max-width: 1370px;
+width: 100%;
+margin: 0 auto;
+border-radius: 0.5rem;
+overflow: hidden;
+}
+.table .row{
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+}
+.table .row img{
+    padding: 1rem 6rem;
+    background-size: cover;
+}
+.table .row .text{
+    flex-grow: 1;
+    padding-left: 1rem;
+    font-size: 1.5rem;
+}
+
+.table .row.green{
+    background-color: #81d8a0;
+}
+.table .row.gray{
+    background-color: #cccbcb;
+}
+.footer{
+    height: 100px;
+    background-color: #191414;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.footer .text{
+    color: #fff;
+    font-size: 1.5rem;
+}
+

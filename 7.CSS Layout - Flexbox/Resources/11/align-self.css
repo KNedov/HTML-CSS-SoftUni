@@ -1,0 +1,29 @@
+.flex-container{
+    align-items:flex-start;
+    width: 400px;
+    height: 200px;
+    padding: 20px;
+    display: flex;
+    border: 3px solid blue;
+    align-items: flex-start;
+}
+
+.flex-item{
+   padding: 20px;
+    display: flex;
+    border: 3px solid black;
+    flex-basis: 300px;
+}
+.align-items-flex-start{
+    align-self: flex-start;
+    
+}
+.align-self-center{
+    align-self:center;
+}
+.align-self-flex-end{
+    align-self: flex-end;
+}
+.align-self-baseline{
+    align-self: baseline;
+}

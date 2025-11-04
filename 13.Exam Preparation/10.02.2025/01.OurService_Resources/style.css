@@ -1,0 +1,108 @@
+@import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&display=swap');
+@import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css');
+
+*,
+*::before,
+*::after {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --bg-clr: #e4f2f3;
+    --green-clr: #14b1bb;
+    --su-clr: #23423e;
+    --service-clr: #0aaeb9;
+
+}
+
+body {
+    font-family: 'Lora', sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+
+}
+
+.main {
+    background-color: var(--bg-clr);
+    border: 2px solid var(--green-clr);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+    padding-top: 5rem;
+    padding-bottom: 3rem;
+    
+
+}
+
+.main .quote {
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+
+.card-container,
+.logo-container {
+    display: flex;
+    gap: 2rem;
+}
+
+.card-container .card {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    gap: 1rem;
+    max-width: 350px;
+}
+
+.card-container .card .img {
+    max-width: 150px;
+    width: 100%;
+    height: auto;
+    padding-top: 2rem;
+    background-size: cover;
+
+}
+.card-container .card .text{
+text-align: center;
+}
+.card-container .card .more{
+text-decoration: none;
+color: #fff;
+}
+
+.logo-container .logo{
+    width: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 0.5rem;
+}
+.rights .softUni{
+    color: var(--su-clr);
+}
+.green {
+    background-color: var(--green-clr);
+    color: #fff;
+    padding: 1rem;
+
+}
+
+.greenText {
+    color: var(--green-clr);
+    font-size: 1.5rem;
+}
+
+@media (max-width:1200px) {
+    .main {
+        padding-left:  1.25rem;
+        padding-right: 1.25rem;
+    }
+}

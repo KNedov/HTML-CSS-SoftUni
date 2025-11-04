@@ -1,0 +1,16 @@
+@media (max-width:600px) {
+
+    header nav {
+        flex-direction: column;
+    }
+
+    .our-dogs ul li img {
+        width: 210PX;
+        height: 210PX;
+    }
+    .helpNeed ul{
+
+        flex-direction: column;
+    }
+
+}

@@ -1,0 +1,16 @@
+div{
+    width: 300px;
+    border: 2px solid black;
+}
+.overflow-visible{
+     max-height: 110px;
+     overflow: visible;
+}
+.overflow-hidden{
+      max-height: 110px;
+    overflow: hidden;
+}
+.overflow-scroll{
+    max-height: 110px;
+    overflow: scroll;
+}

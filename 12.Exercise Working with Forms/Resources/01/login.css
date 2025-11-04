@@ -1,0 +1,70 @@
+* *::after,
+*::before {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+html {
+    background-color: #eeeeee;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    width: 300px;
+    padding: 2rem;
+    background-color: #fff;
+    box-shadow: 0 0 5px 5px rgb(0, 0, 0, 0.05);
+}
+
+.title {
+    display: inline-block;
+    padding-bottom: 1rem;
+    border-bottom: 3px solid #eeeeee;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.field {
+    display: flex;
+    flex-direction: column-reverse;
+    margin-bottom: 1rem;
+    font-weight: bold;
+}
+
+.input {
+    padding: .75rem;
+    flex-grow: 1;
+
+    border: 3px solid #eeeeee;
+}
+.label{
+    margin-bottom: 2px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.input:required~.label::after {
+    content: "*";
+    margin-left: 3px;
+    color: red;
+}
+
+.btn {
+    width: 100%;
+    background-color: #ff8c00;
+    color: #fff;
+    padding: 0.75rem;
+
+    border-radius: 0.25rem;
+    border: 2px solid #ff8c00;
+}
+
+.btn:hover {
+    background-color: #fff;
+    color: #ff8c00;
+
+}

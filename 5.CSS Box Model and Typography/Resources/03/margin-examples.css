@@ -1,0 +1,18 @@
+
+div{
+    border: 2px solid black;
+}
+body {
+  padding: 0px 30px 60px 30px ;
+  border: 2px solid black;
+}
+
+.uniform{
+    margin: 20px;
+}
+.non-uniform{
+    margin: 10px 30px 20px 40px;
+}
+.negative{
+    margin:-20px;
+}

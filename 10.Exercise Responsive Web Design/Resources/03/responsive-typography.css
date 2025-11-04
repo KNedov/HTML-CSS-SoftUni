@@ -1,0 +1,13 @@
+html{
+    background-color: lightgray;
+}
+body{
+    max-width: 1200px;
+    width: 100%;
+    margin: 1rem auto;
+    padding: 1rem 0;
+    background-color: white;
+    border-radius: 0.25rem;
+    box-shadow: 0 0 10px 10px rgb(85, 85, 85,0.25);
+
+}

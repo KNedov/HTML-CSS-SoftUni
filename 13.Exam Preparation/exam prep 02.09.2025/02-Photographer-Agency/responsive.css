@@ -1,0 +1,69 @@
+@media screen and (max-width:600px) {
+    header {
+
+        padding: 2rem;
+    }
+
+    header nav {
+        flex-direction: column;
+        justify-content: center;
+        margin-left: 0;
+    }
+
+    header nav ul {
+
+        display: flex;
+        align-items: center;
+
+        flex-direction: column;
+        gap: 0.25rem;
+    }
+
+    header .header-title {
+        padding: 0.5rem 0;
+    }
+
+    header .header-title h1 {
+        font-size: 2rem;
+    }
+
+    header .header-title p {
+        font-size: 1rem;
+    }
+
+    header .header-title button {
+        font-size: 1rem;
+    }
+
+    main .choose-us ul {
+
+        display: flex;
+        flex-direction: column;
+        margin: 0 6rem;
+        gap: 1rem;
+    }
+
+    main .about-us {
+        width: auto;
+        margin: 0 4rem;
+    }
+
+    main .team-description-wrapper {
+        width: 55%;
+    }
+
+    main .team-description-wrapper ul {
+        gap: 4rem;
+
+    }
+
+    main .team-description-wrapper ul img {
+        width: 100%;
+        height: auto;
+
+    }
+
+    main .team-description-wrapper ul li p {
+        font-size: 0.75rem;
+    }
+}

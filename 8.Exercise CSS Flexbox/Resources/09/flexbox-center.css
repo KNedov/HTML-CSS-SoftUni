@@ -1,0 +1,14 @@
+body{
+    background-color: #eeeeee;
+}
+.container{
+    background-color: #ffffff;
+    width: 600px;
+    padding: 20px;
+    margin: 60px auto;
+    display: flex;
+    justify-content: start;
+    align-items: start;
+    flex-direction: column;
+    box-shadow: 0 0 20px 5px rgb(0, 0, 0,0.1)
+}

@@ -1,0 +1,70 @@
+*,*::before,*::after{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+:root{
+    --blue-clr:#85dcff;
+    --green-clr: #42aa59
+}
+img{
+display: block;
+width: 100%;
+height: auto;
+
+}
+body{
+    font-family: "Inter",sans-serif;
+    background-color: var(--blue-clr);
+    
+    
+}
+.section{
+    max-width: 1600px;
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    gap: 2rem;
+    margin: 0 auto;
+    padding: 6rem 2rem;
+    min-height: 100vh;
+}
+.section .img{
+    width: 35%;
+    box-shadow: 4px 4px 15px 2px #000;
+}
+.section .title{
+    font-size: 3rem;
+    max-width: 14ch;
+    padding-bottom: 1rem;
+}
+.section .content{
+    flex-grow: 1;
+    
+}
+.section .btn-container{
+    display: flex;
+    justify-content: flex-start;
+    align-items:flex-start;
+    gap: 1rem;
+    margin-top: 2rem;
+}
+
+.section .btn-container .btn{
+    padding: 0.75rem 1.75rem;
+    background: #fff;
+    border-radius: 0.25rem;
+    text-decoration: none;
+    color: #000;
+    font-weight: 300;
+    border: 1px solid white;
+}
+.section .btn-container .primary{
+    background-color: var(--green-clr);
+    border-color: #000;
+    transition: all 0.4s ease-in-out;
+}
+.section .btn-container .primary:hover{
+background-color: #000;
+color: #fff;
+}

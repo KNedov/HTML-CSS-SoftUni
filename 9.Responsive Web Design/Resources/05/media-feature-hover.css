@@ -1,0 +1,19 @@
+.none{
+cursor: none;
+}
+.hover{
+    cursor: pointer;
+}
+
+@media (hover: none) {
+body::before {
+display: block;
+content: 'The device does NOT support hover';
+}
+} 
+@media (hover: hover) {
+body::before {
+display: block;
+content: 'The device does support hover';
+}
+} 

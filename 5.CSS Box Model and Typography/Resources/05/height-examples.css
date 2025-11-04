@@ -1,0 +1,21 @@
+body{
+    border: 2px solid black;
+    
+}
+div{
+    border: 2px solid black;
+    margin: 20px;
+}
+.fixed{
+    height: 200px;
+}
+.percentage{
+    height: 50%;
+}
+.viewport{
+    height: 50vh;
+}
+.min-max{
+    min-height: 300px;
+    max-height: 500px;
+}

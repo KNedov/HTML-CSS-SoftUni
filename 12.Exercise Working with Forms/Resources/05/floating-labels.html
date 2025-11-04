@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Document</title>
+        <link rel="stylesheet" href="./floating-labels.css" />
+    </head>
+    <body>
+        <article class="register-card">
+            <h1 class="title">Register</h1>
+            <form action="#" method="get">
+                <fieldset class="fieldset">
+                    <legend class="legend">Login information</legend>
+                    <div class="field">
+                        <input
+                            class="input"
+                            type="email"
+                            name="email"
+                            placeholder=""
+                            id="email"
+                        />
+                        <label class="label" for="email">Email</label>
+                    </div>
+                    <p class="text">example:john.doe@gmail.com</p>
+                    <div class="field">
+                        <input
+                            class="input"
+                            type="password"
+                            name="password"
+                            placeholder=""
+                            id="pass"
+                        />
+                        <label class="label" for="pass">Password</label>
+                    </div>
+                    <p class="text">
+                        minimum 6 characters,letter and numbers at least 1
+                        special character
+                    </p>
+                </fieldset>
+
+                <fieldset class="fieldset">
+                    <legend class="legend">Additional information</legend>
+                    <label class="label date" for="date">Date of Birth</label>
+                    <input class="input date" type="date" name="date" id="date" />
+                    <p class="text">example:john:doe@gmail.com</p>
+                </fieldset>
+                <button class=" btn" type="submit">Login</button>
+            </form>
+        </article>
+    </body>
+</html>

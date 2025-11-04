@@ -1,0 +1,80 @@
+* {
+    padding: 0;
+    margin: 0;
+
+}
+
+html {
+    background-color: rgb(238, 238, 238);
+}
+
+.main {}
+
+.container {
+    max-width: 1300px;
+    height: auto;
+    width: 100%;
+    margin: 100px auto 0;
+    display: flex;
+    gap: 1.7rem;
+
+}
+
+.gapper {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.section {
+
+    background-color: white;
+    display: flex;
+    border-radius: 0.25rem;
+    flex-grow: 1;
+    justify-content: end;
+    align-items: center;
+    padding: 20px;
+
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 2rem;
+    justify-content: center;
+}
+
+.logo {
+    width: 150px;
+    height: 150px;
+    background-color: rgb(0, 153, 0);
+    flex-shrink: 0;
+    border-radius: 100%;
+    background-clip: content-box;
+    padding: 0.4rem;
+    box-shadow: 0 0 15px 5px rgb(158, 158, 158, 0.4);
+}
+
+.image {
+    width: 70px;
+}
+
+.text {
+    display: flex;
+    color: gray;
+}
+
+.section.third {
+    width: 55%;
+    align-items: flex-start;
+    flex-flow: column;
+
+    gap: 20px;
+}
+
+.name {
+    font-weight: bold;
+    font-size: 2rem;
+}

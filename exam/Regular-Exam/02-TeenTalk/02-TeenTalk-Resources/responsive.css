@@ -1,0 +1,49 @@
+/* TO DO... */
+@media (max-width:600px){
+.home-feature-card{
+    width: 100%;
+}
+.home-heading-container{
+    width: 95%;
+}
+.home-cta-btn{
+    padding-left: 20px;
+    padding-right: 20px;
+    font-size: 16px;
+    margin-right: 24px;
+}
+.home-feature-card1, .home-feature-card2{
+    width: 100%;
+}
+.home-features{
+    height: auto;
+}
+.home-stats{
+    display: flex;
+    flex-direction: column ;
+    gap: 24px;
+}
+.home-image2, .home-image3, .home-image4{
+    width: 405px;
+    height: 295px;
+}
+.home-hero{
+    flex-direction: column-reverse;
+}
+.home-hero-text-container{
+    width: 100%;
+    margin-left: 0;
+    align-items: center;
+    padding: 0 0.75rem;
+}
+.home-text02{
+    text-align: center;
+}
+.home-cta-btn2{
+    align-self: center;
+    padding: 1rem 1.5rem;
+}
+.home-image1{
+    width: 100%;
+}
+}

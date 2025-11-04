@@ -1,0 +1,91 @@
+*,
+*::before,
+*::after {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    border: none;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100Vh;
+    background-color: #eeeeee;
+
+}
+
+.form {
+    padding: 2rem 2rem;
+    width: 500px;
+    border-radius: 0.25rem;
+    box-shadow: 0 0 5px 5px rgb(0, 0, 0, 0.05);
+    background-color: #fff;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.fieldset>.title {
+    padding-bottom: 3rem;
+}
+
+.form .field {
+    display: flex;
+    flex-direction: column-reverse;
+    position: relative;
+    padding: 1.5rem;
+}
+
+.title {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.field .title {
+    font-size: 1rem;
+    color: #4c4c4c;
+}
+
+.field .title.floating {
+    top: 2rem;
+    position: absolute;
+}
+
+.input {
+    padding: 0.5rem;
+    border-bottom: 2px solid #eeeeee;
+
+}
+
+.input:required~.title::after {
+    content: '*';
+    padding-left: 0.25rem;
+    color: red;
+}
+
+.input:focus~.title.floating,
+.input:not(:placeholder-shown)~.title.floating {
+    top: 0;
+}
+
+.field:has(input:invalid) .desc {
+    color: red;
+}
+
+.field:has(input:placeholder-shown) .desc {
+    color: lightslategray;
+}
+
+
+.desc {
+    font-size: 0.75rem;
+    color: lightslategray;
+}
+
+.btn {
+    padding: 1rem;
+    width: 100%;
+    font-weight: bold;
+    font-size: 1.25rem;
+    border-radius: 0.25rem;
+}

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Document</title>
+        <link rel="stylesheet" href="./contact.css" />
+    </head>
+    <body>
+        <form class="form" action="#" method="get">
+            <fieldset class="fieldset">
+                <legend class="title">Contact</legend>
+
+                <p class="field">
+                    <span class="desc">First and Last name is enough</span>
+                    <input class="input" type="text" name="name" id="name" placeholder="" required/>
+                    <label class="title floating" for="name">Your Name</label>
+                </p>
+                <p class="field">
+                    <span class="desc">example:john.doe@gmail.com</span>
+                    <input class="input" type="email" name="email" id="email" placeholder="" required />
+                    <label class="title floating" for="email">Email</label>
+                </p>
+                <p class="field">
+                    <span class="desc">What is this about?</span>
+                    <input class="input" type="text" name="subject" id="subject" placeholder="" />
+                    <label class="title floating" for="subject">Subject</label>
+                </p>
+                <p class="field">
+                    <span class="desc">Let us know what you need?</span>
+                    <textarea
+                        placeholder=""
+                        class="input"
+                        name="message"
+                        rows="4"
+                        cols="20"
+                        id="message"
+                    ></textarea>
+                    <label  class="title" for="message">Message</label>
+                </p>
+                
+
+            </fieldset>
+            <button class="btn" type="submit">Send</button>
+        </form>
+    </body>
+</html>

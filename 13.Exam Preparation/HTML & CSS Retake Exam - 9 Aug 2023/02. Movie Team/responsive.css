@@ -1,0 +1,54 @@
+@media(max-width:600px) {
+    header nav {
+
+        justify-content: center;
+    }
+
+    header nav ul {
+        padding-top: 0.5rem;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 0.5rem;
+        justify-content: center;
+    }
+
+    header nav ul li {
+        padding: 0;
+    }
+
+    .header-title {
+        padding: 0;
+    }
+
+    .header-title h1 {
+        font-size: 40px;
+    }
+
+    .header-title button {
+        font-size: 18px;
+    }
+    
+.team-description ul{
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+}
+.team-description-wrapper, .about-us{
+    width: auto;
+}
+.choose-us{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.choose-us ul{
+    flex-direction: column;
+    max-width: 50%;
+    gap: 1rem;
+   
+}
+.blog-news ul{
+    flex-wrap: wrap;
+    gap: 2rem;
+}
+}

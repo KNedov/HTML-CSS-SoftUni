@@ -1,0 +1,81 @@
+@media (max-width:600px) {
+    .home-header {
+        justify-content: center;
+        align-items: center;
+        height: auto;
+    }
+
+
+
+    .home-nav {
+        padding-left: 0;
+    }
+
+    .home-container01 {
+        flex-grow: 1;
+    }
+
+    .navigation-links-nav {
+        align-items: flex-start;
+        justify-content: center;
+        flex-direction: column;
+        gap: 1rem;
+
+
+    }
+
+    .navigation-links-text1 {
+        text-align: center;
+        margin-left: 0;
+    }
+
+    .blog-post-card3-blog-post-card {
+        flex-direction: column;
+    }
+
+    .home-stats {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .home-stat {
+        width: 40%;
+    }
+
+    .home-pricing {
+        flex-wrap: wrap;
+
+    }
+
+    .home-container06 {
+        flex-direction: column;
+        flex-wrap: wrap;
+        width: 100%;
+        flex-grow: 1;
+    }
+
+    .home-container07 {
+        align-items: center;
+        flex-grow: 1;
+    }
+
+    .home-container08 {
+        width: 100%;
+        flex-wrap: wrap;
+        flex-grow: 1;
+        justify-content: center;
+    }
+
+    .home-container09 {
+        min-width: 60%;
+        margin-right: 0;
+        margin-bottom: 2rem;
+        flex-grow: 1;
+    }
+
+    .home-text03 {
+        text-align: center;
+    }
+}

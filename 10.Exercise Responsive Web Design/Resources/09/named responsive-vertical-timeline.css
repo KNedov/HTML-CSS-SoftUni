@@ -1,0 +1,125 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+html {
+    background-color: #eeeeee;
+    padding: 2rem;
+}
+
+body {
+    border: 2px solid #d0d0d0;
+    border-radius: 0.25rem;
+    padding: 2rem;
+}
+
+.header {
+    display: flex;
+    justify-content: center;
+    background-color: white;
+    padding: 1rem 1rem;
+    margin-bottom: 2rem;
+    border-radius: 0.25rem;
+
+}
+
+.section {
+    
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    position: relative;
+}
+
+.right {
+    display: flex;
+    flex-direction: row-reverse;
+    
+}
+
+.left {
+    display: flex;
+}
+
+.container {
+    background-color: white;
+    width: calc(50% - 2rem);
+    display: flex;
+    flex-direction: column;
+    border-radius: 0.25rem;
+    box-shadow: 0 0 5px 5px rgb(13, 13, 13,0.015);
+    padding: 1.75rem;
+}
+
+.second,
+.fourth,
+.sixth {
+justify-content: flex-end;
+align-items: flex-end;
+text-align: end;
+}
+.divider{
+    width: 2px;
+    height: calc(100% + 4rem);
+    position: absolute;
+    top:-2rem;
+    left: calc(50% - 2px);
+    background-color: #d0d0d0;
+}
+.point{
+    width: 2rem;
+    height: 2rem;
+    display: flex;
+    margin: 0.5rem;
+    position: absolute;
+    left: calc(50% - 1.57rem);
+    border-radius: 100%;
+    z-index: 1;
+    border: 1px solid white;
+    
+}
+.point.orange{
+    background-color: #ffa500;
+}
+.point.green{
+    background-color: #00cc00;
+}
+@media (max-width:1200px){
+}
+@media (max-width:600px){
+    .section{
+        padding-left: 2rem;
+    }
+.container{
+    width:auto;
+    max-width: none;
+    justify-content: flex-start;
+    align-items: flex-start;
+    
+}
+
+.right {
+    display: flex;
+    flex-direction: row;
+    
+}
+.second,
+.fourth,
+.sixth {
+justify-content: flex-start;
+align-items: flex-start;
+text-align: start;
+}
+.divider{
+    left: 0.25rem;
+}
+.point{
+    left:-1rem
+}
+h1{
+    font-size: 1.5em;
+    text-align: center;
+}
+}

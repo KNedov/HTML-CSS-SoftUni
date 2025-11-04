@@ -1,0 +1,8 @@
+.text{
+    margin-bottom: 2rem;
+}
+#pet-select{
+    display: block;
+    min-width: 20ch;
+    min-height: 20ch;
+}

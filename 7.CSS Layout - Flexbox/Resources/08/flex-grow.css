@@ -1,0 +1,42 @@
+.flex-container{
+    padding: 20px;
+    width: 400px;
+    display: flex;
+    border: 3px solid blue;
+}
+
+.flex-item{
+   padding: 20px;
+    display: flex;
+    border: 3px solid black;
+}
+.align-items-flex-start{
+    align-items: flex-start;
+}
+.flex-wrap-wrap{
+    flex-wrap: wrap;
+}
+.flex-grow{
+    flex-grow: 0;
+   
+}
+.flex-grow-one{
+    flex-grow: 1;
+   
+}
+.flex-grow-2nd-only{
+    flex-grow:1;
+}
+
+.flex-grow-proportional:nth-child(1){
+    flex-grow: 1;
+}
+.flex-grow-proportional:nth-child(2){
+    flex-grow: 2;
+}
+.flex-grow-proportional:nth-child(3){
+    flex-grow: 3;
+}
+
+
+

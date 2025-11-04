@@ -1,0 +1,53 @@
+@media (max-width:600px){
+    .home-hero{
+        flex-direction: column-reverse;
+    }
+    .home-image1
+{
+    width: 100%;
+}
+.home-cta-btn{
+    padding-left: 16px;
+    padding-right: 16px;
+}
+.home-hero-text-container{
+    width: 100%;
+    margin-left: 0;
+}
+.home-cta-btn2 {
+align-self: center;
+padding: 1rem 1rem;
+}
+.home-heading-container{
+    width: 100%;
+}
+.home-features{
+    padding-left: 20px;
+    padding-right: 20px;
+    height: auto;
+}
+.home-cards-container{
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.home-feature-card{
+    width: 100%;
+}
+.home-image2, .home-image3, .home-image4{
+    width: 425px;
+    height: 305px;
+    
+}
+.home-text04, .home-text05, .home-text06, .home-text07 {
+font-size: 15px;
+}
+.home-feature-card1, .home-feature-card2{
+    flex-direction: column;
+    width: 100%;
+}
+.home-stats{
+    display: flex;
+    flex-direction: column;
+}
+}

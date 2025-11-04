@@ -1,0 +1,98 @@
+*,*::before,*::after{
+    padding: 0;
+    margin: 0;
+}
+body{
+    font-family:'Inter',sans-serif;
+    background-image: url(./images/background.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.wrapper{
+    max-width: 1600px;
+    width: 100%;
+    margin: 1rem auto;
+    display: flex;
+    gap: 2.75rem;
+    align-items: stretch;
+    
+    justify-content: center;
+    flex-grow: 1;
+    
+}
+.horizontal{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex-grow: 2;
+    justify-content: space-between;
+    gap: 2.75rem;
+}
+
+.card{
+    flex-grow: 2;
+    background-color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem 2rem;
+    gap: 2rem;
+}
+ .card .context{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    font-size: 2rem;
+    align-items: flex-start;
+    justify-content: space-around;
+}
+ .card .context .comma{
+max-width: 20%;
+}
+ .card .name{
+font-size: 2rem;
+font-weight: 600;
+}
+ .card .img{
+    max-width: 22%;
+    aspect-ratio: 1/1;
+    border-radius: 100%;
+}
+.vertical {
+    max-width: 30%;
+   
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+}
+.vertical .card {
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    flex-grow: 1;
+    height: auto;
+    flex-wrap: wrap;
+    
+}
+.vertical .card .context{
+    padding-top: 4rem;
+    align-items: flex-start;
+    justify-content: flex-start;
+    flex-grow: 1;
+    gap: 4rem;
+    border-bottom: 1px solid gray;
+}
+.vertical .card .image-container{
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+   
+}
+.text {
+    color: #595959;
+    font-size: 1.5rem;
+}
+.vertical .card .profesion{
+    font-size: 1rem;
+}
+

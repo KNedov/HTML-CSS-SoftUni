@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Document</title>
+        <link rel="stylesheet" href="./icons-and-state.css" />
+    </head>
+    <body>
+        <form action="#" method="get" class="form">
+            <h1 class="title">Login</h1>
+            <div class="field">
+                <p class="desc">example:konstantin.dankov@gmail.com</p>
+                <input
+                    type="email"
+                    class="input"
+                    name="email"
+                    id="email"
+                    required
+                />
+
+                <label class="label" for="email">Email <span class="icon email"></span></label>
+                
+            </div>
+            <div class="field">
+                <p class="desc">
+                    minimum 6 characters,letters and numbers, at least 1 special
+                    character
+                </p>
+                <input
+                    class="input"
+                    type="password"
+                    name="password"
+                    id="pass"
+                    required
+                />
+                <label class="label pass" for="pass">Password <span class="icon password"></span></label>
+            </div>
+            <button class="btn" type="submit">Login</button>
+        </form>
+    </body>
+</html>

@@ -1,0 +1,55 @@
+@media (max-width:600px){
+    .home-cta-btn {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+    .home-navbar{
+        padding-left: 75px;
+    }
+    .home-heading-container {
+        width: auto;
+    }
+    .home-image2, .home-image3, .home-image4{
+        width: 400px;
+        height: 280px;
+    }
+    .home-cards-container{
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+    .home-feature-card,.home-feature-card1,.home-feature-card2{
+        width: auto;
+    }
+    .home-features{
+        height: auto;
+    }
+ 
+    .home-stats{
+        display: flex;
+        flex-direction: column;
+    }
+
+    .home-hero{
+        flex-direction: column-reverse;
+        justify-content: center;
+        align-items: center;
+    }
+    .home-hero-text-container{
+        width: auto;
+        margin-left: 0;
+        justify-content: center;
+        align-items: center;
+    }
+    .home-image1{
+        width: 100%;
+    }
+    .home-heading{
+        font-size: 45px;
+    }
+    .home-cta-btn2 {
+       align-self: auto;
+       padding-left: 0.75rem;
+       padding-right: 0.75rem;
+    }
+}
